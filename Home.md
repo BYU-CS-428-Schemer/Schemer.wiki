@@ -6,6 +6,7 @@ Build a website that helps authors of Fiction novels organize their plots, chara
 
 ## Info
 -[[About the team]]
+
 -[[Description and overview]]
 
 ## Weekly status reports
