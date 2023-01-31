@@ -5,8 +5,8 @@ Build a website that helps authors of Fiction novels organize their plots, chara
 ![image](https://user-images.githubusercontent.com/77473043/212197406-0bc0688d-2268-442e-b0f2-0cf36e222ef4.png)
 
 ## Info
-*[[About the team]]
-*[[Description and overview]]
+-[[About the team]]
+-[[Description and overview]]
 
 ## Weekly status reports
 Week | Report Link                                          
