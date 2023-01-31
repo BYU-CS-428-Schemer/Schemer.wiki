@@ -1,4 +1,4 @@
-## Group Members;
+## Group Members
 * Jacob Christensen
 * Emma Harrington
 * Drew Moss
