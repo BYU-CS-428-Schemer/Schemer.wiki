@@ -24,17 +24,17 @@ A quick mockup for the visual learners in the audience.
 -We supply the required categories of “characters” and “settings”. User can add or delete their own categories. Dynamic number of categories (2+)
 
 #### Entities / Bios
--User has a collection of entities (characters, settings, concepts, etc.) 
--An entity has 
---Name (Luke Skywalker, Death Star, etc.)
---Image
---Short description (sentence or two). This is what shows up in the mini bio.
---Long description (paragraphs). Detailed backstory, motivations, etc. Up to the user what to put here
---Entity Category (Character, Setting, Concept, Theme, etc.)
---Aliases (“Albus”, “Dumbledore”, “headmaster”, “old sorcerer”).
--The entire Bio/Wiki on an entity can be viewed and edited from the entity’s “Full Bio” page.
--Users can see the list of all their entities on the initial “Bios” page. Clicking on a specific entity navigates to their full bio page.
--Users can edit, add, or delete entities.
+*User has a collection of entities (characters, settings, concepts, etc.) 
+*An entity has 
+**Name (Luke Skywalker, Death Star, etc.)
+**Image
+**Short description (sentence or two). This is what shows up in the mini bio.
+**Long description (paragraphs). Detailed backstory, motivations, etc. Up to the user what to put here
+**Entity Category (Character, Setting, Concept, Theme, etc.)
+**Aliases (“Albus”, “Dumbledore”, “headmaster”, “old sorcerer”).
+*The entire Bio/Wiki on an entity can be viewed and edited from the entity’s “Full Bio” page.
+*Users can see the list of all their entities on the initial “Bios” page. Clicking on a specific entity navigates to their full bio page.
+*Users can edit, add, or delete entities.
 
 #### Account / Login
 -Anyone can create an account
