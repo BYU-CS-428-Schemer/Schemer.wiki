@@ -5,28 +5,78 @@ Build a website that helps authors of Fiction novels organize their plots, chara
 ![image](https://user-images.githubusercontent.com/77473043/212197406-0bc0688d-2268-442e-b0f2-0cf36e222ef4.png)
 
 A quick mockup for the visual learners in the audience.
+##Project Requirements
+###Overall Requirements
+####General
+-Hitting the URL from the browser returns the website
+####The story
+-User has a story, made up of a dynamic number of chapters. 
+-Chapters can be named and have a short description. 
+-A chapter contains text that can be edited and saved.
+-A chapter contains a list of entities that are mentioned within the chapter. These entities will be displayed alongside the text editor for quick reference.
 
-### MVP – Basic Features of the website to work on initially:
-* Text editor where you can type out your story’s text
-* A directory of characters, places, and concepts that are part of a story.
-* Link the bios of characters to wherever they are mentioned in the text. Do the same for places and concepts.
-* Analysis of a specific word or character, showing how often they are mentioned throughout the text.
-### Additional Features that we can keep working on depending on our progress:
-* Break up text into sections / chapters.
-* Show network of character interactions.
-* Quick lookup for synonyms / definitions. (Basically, call an API for websters or dictionary.com and display it on our website)
-* Connecting quotes to specific characters.
-* Charts / projections for character arcs. Link them to events in the story
-* Timeline for plot events (who was where when)
+####Entity Categories
+-There are categories of entities (characters, settings, concepts, etc.) 
+-We supply the required categories of “characters” and “settings”. User can add or delete their own categories. Dynamic number of categories (2+)
 
-## Technical Requirements:
-### General:
-* Host the website with an actual URL
-* Setup request/response calls between server and client
-### Front-end:
-* Develop website with a JavaScript framework (React or Vue)
-* Creating pages / tabs for characters, locations, etc.
-* Creating a text editor with additional interactive features. 
-### Back-end:
-* Store the text of the story and be able to save changes to the text.
-* Store data for characters that can be fetched and displayed on the website.
+####Entities / Bios
+-User has a collection of entities (characters, settings, concepts, etc.) 
+-An entity has 
+--Name (Luke Skywalker, Death Star, etc.)
+--Image
+--Short description (sentence or two). This is what shows up in the mini bio.
+--Long description (paragraphs). Detailed backstory, motivations, etc. Up to the user what to put here
+--Entity Category (Character, Setting, Concept, Theme, etc.)
+--Aliases (“Albus”, “Dumbledore”, “headmaster”, “old sorcerer”).
+-The entire Bio/Wiki on an entity can be viewed and edited from the entity’s “Full Bio” page.
+-Users can see the list of all their entities on the initial “Bios” page. Clicking on a specific entity navigates to their full bio page.
+-Users can edit, add, or delete entities.
+
+####Account / Login
+-Anyone can create an account
+-User can log in and log out once they have registered
+-User can create one story (for now)
+###Pages
+--Login/Register page
+--Home / Text Editor Page
+--Left sidebar
+---Display Chapters
+---Option to add or delete chapters (verification on deleting chapters with text)
+--Text Editor (center)
+---Button to save text changes (auto save would be cool, but let’s do manual save first)
+--Right sidebar
+---Column of relevant entities for that chapter
+---Selected short-bio with link to full bio
+---Maybe the selected short-bio slides in from the side when a short bio is selected?
+-Bios Page
+--At first, list all Entities by Category with their short descriptions
+--When entity is selected, full Bio page is brought up
+--Full Bio page has input fields for name, image, and descriptions.
+--Save changes button.
+###Demonstration 1 Features:
+-Login / New User
+-Front-end of the website works with dummy data that does not persist after refreshing
+-Creating text for the story
+-Creating entities (characters, settings…)
+-Minimal UX designs implemented
+
+###Demonstration 2 Features:
+-Hook up front end and back end
+-User data persists
+-Entities can be created, edited, deleted
+-Quick links from mini-bios to bio pages work
+-Full UX design implemented
+
+###Demonstration 3
+-All interactions between client and server are functional
+-Login/logout
+-Edit text of the story
+-Edit entities
+-Backend successfully returns entity list relevant per chapter
+
+###More Features
+-We can work on these once we finish the MVP. We will not work on these until the MVP features are complete, but we should consider scaling to these as we develop.
+-Quick dictionary / thesaurus
+-Entity analysis (how often do they appear in the text)
+-Timeline
+-Paged text editor (FE)
