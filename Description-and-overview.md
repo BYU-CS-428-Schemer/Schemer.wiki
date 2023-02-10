@@ -6,24 +6,24 @@ Build a website that helps authors of Fiction novels organize their plots, chara
 
 A quick mockup for the visual learners in the audience.
 
-##Project Requirements
+## Project Requirements
 
-###Overall Requirements
+### Overall Requirements
 
-####General
+#### General
 -Hitting the URL from the browser returns the website
 
-####The story
+#### The story
 -User has a story, made up of a dynamic number of chapters. 
 -Chapters can be named and have a short description. 
 -A chapter contains text that can be edited and saved.
 -A chapter contains a list of entities that are mentioned within the chapter. These entities will be displayed alongside the text editor for quick reference.
 
-####Entity Categories
+#### Entity Categories
 -There are categories of entities (characters, settings, concepts, etc.) 
 -We supply the required categories of “characters” and “settings”. User can add or delete their own categories. Dynamic number of categories (2+)
 
-####Entities / Bios
+#### Entities / Bios
 -User has a collection of entities (characters, settings, concepts, etc.) 
 -An entity has 
 --Name (Luke Skywalker, Death Star, etc.)
@@ -36,12 +36,12 @@ A quick mockup for the visual learners in the audience.
 -Users can see the list of all their entities on the initial “Bios” page. Clicking on a specific entity navigates to their full bio page.
 -Users can edit, add, or delete entities.
 
-####Account / Login
+#### Account / Login
 -Anyone can create an account
 -User can log in and log out once they have registered
 -User can create one story (for now)
 
-###Pages
+### Pages
 --Login/Register page
 --Home / Text Editor Page
 --Left sidebar
@@ -59,28 +59,28 @@ A quick mockup for the visual learners in the audience.
 --Full Bio page has input fields for name, image, and descriptions.
 --Save changes button.
 
-###Demonstration 1 Features:
+### Demonstration 1 Features:
 -Login / New User
 -Front-end of the website works with dummy data that does not persist after refreshing
 -Creating text for the story
 -Creating entities (characters, settings…)
 -Minimal UX designs implemented
 
-###Demonstration 2 Features:
+### Demonstration 2 Features:
 -Hook up front end and back end
 -User data persists
 -Entities can be created, edited, deleted
 -Quick links from mini-bios to bio pages work
 -Full UX design implemented
 
-###Demonstration 3
+### Demonstration 3
 -All interactions between client and server are functional
 -Login/logout
 -Edit text of the story
 -Edit entities
 -Backend successfully returns entity list relevant per chapter
 
-###More Features
+### More Features
 -We can work on these once we finish the MVP. We will not work on these until the MVP features are complete, but we should consider scaling to these as we develop.
 -Quick dictionary / thesaurus
 -Entity analysis (how often do they appear in the text)
