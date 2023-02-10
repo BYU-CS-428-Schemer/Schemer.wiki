@@ -5,10 +5,14 @@ Build a website that helps authors of Fiction novels organize their plots, chara
 ![image](https://user-images.githubusercontent.com/77473043/212197406-0bc0688d-2268-442e-b0f2-0cf36e222ef4.png)
 
 A quick mockup for the visual learners in the audience.
+
 ##Project Requirements
+
 ###Overall Requirements
+
 ####General
 -Hitting the URL from the browser returns the website
+
 ####The story
 -User has a story, made up of a dynamic number of chapters. 
 -Chapters can be named and have a short description. 
@@ -36,6 +40,7 @@ A quick mockup for the visual learners in the audience.
 -Anyone can create an account
 -User can log in and log out once they have registered
 -User can create one story (for now)
+
 ###Pages
 --Login/Register page
 --Home / Text Editor Page
@@ -53,6 +58,7 @@ A quick mockup for the visual learners in the audience.
 --When entity is selected, full Bio page is brought up
 --Full Bio page has input fields for name, image, and descriptions.
 --Save changes button.
+
 ###Demonstration 1 Features:
 -Login / New User
 -Front-end of the website works with dummy data that does not persist after refreshing
