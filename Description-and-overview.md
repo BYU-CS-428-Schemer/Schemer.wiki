@@ -24,17 +24,17 @@ A quick mockup for the visual learners in the audience.
 -We supply the required categories of “characters” and “settings”. User can add or delete their own categories. Dynamic number of categories (2+)
 
 #### Entities / Bios
-*User has a collection of entities (characters, settings, concepts, etc.) 
-*An entity has 
-**Name (Luke Skywalker, Death Star, etc.)
-**Image
-**Short description (sentence or two). This is what shows up in the mini bio.
-**Long description (paragraphs). Detailed backstory, motivations, etc. Up to the user what to put here
-**Entity Category (Character, Setting, Concept, Theme, etc.)
-**Aliases (“Albus”, “Dumbledore”, “headmaster”, “old sorcerer”).
-*The entire Bio/Wiki on an entity can be viewed and edited from the entity’s “Full Bio” page.
-*Users can see the list of all their entities on the initial “Bios” page. Clicking on a specific entity navigates to their full bio page.
-*Users can edit, add, or delete entities.
+-User has a collection of entities (characters, settings, concepts, etc.) 
+-An entity has 
+    -Name (Luke Skywalker, Death Star, etc.)
+    -Image
+    -Short description (sentence or two). This is what shows up in the mini bio.
+    -Long description (paragraphs). Detailed backstory, motivations, etc. Up to the user what to put here
+    -Entity Category (Character, Setting, Concept, Theme, etc.)
+    -Aliases (“Albus”, “Dumbledore”, “headmaster”, “old sorcerer”).
+-The entire Bio/Wiki on an entity can be viewed and edited from the entity’s “Full Bio” page.
+-Users can see the list of all their entities on the initial “Bios” page. Clicking on a specific entity navigates to their full bio page.
+-Users can edit, add, or delete entities.
 
 #### Account / Login
 -Anyone can create an account
@@ -42,22 +42,22 @@ A quick mockup for the visual learners in the audience.
 -User can create one story (for now)
 
 ### Pages
---Login/Register page
---Home / Text Editor Page
---Left sidebar
----Display Chapters
----Option to add or delete chapters (verification on deleting chapters with text)
---Text Editor (center)
----Button to save text changes (auto save would be cool, but let’s do manual save first)
---Right sidebar
----Column of relevant entities for that chapter
----Selected short-bio with link to full bio
----Maybe the selected short-bio slides in from the side when a short bio is selected?
+-Login/Register page
+-Home / Text Editor Page
+-Left sidebar
+    -Display Chapters
+    -Option to add or delete chapters (verification on deleting chapters with text)
+-Text Editor (center)
+    -Button to save text changes (auto save would be cool, but let’s do manual save first)
+-Right sidebar
+    -Column of relevant entities for that chapter
+    -Selected short-bio with link to full bio
+    -Maybe the selected short-bio slides in from the side when a short bio is selected?
 -Bios Page
---At first, list all Entities by Category with their short descriptions
---When entity is selected, full Bio page is brought up
---Full Bio page has input fields for name, image, and descriptions.
---Save changes button.
+    -At first, list all Entities by Category with their short descriptions
+    -When entity is selected, full Bio page is brought up
+    -Full Bio page has input fields for name, image, and descriptions.
+    -Save changes button.
 
 ### Demonstration 1 Features:
 -Login / New User
